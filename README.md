@@ -30,6 +30,7 @@ Passionate developer exploring algorithms and data structures with a focus on Ad
 
 - [Sternenfisch-Diary](https://github.com/RobertBoettcherSF/Sternenfisch-Diary) — dated notes, now public (2026-11-06)
 - [us-field-manuals](https://github.com/RobertBoettcherSF/us-field-manuals) — catalogue of US military field manuals (public domain) with practical, MIT-licensed guides derived from them (2026-12-11)
+- [ask-my-makers](https://github.com/RobertBoettcherSF/ask-my-makers) — design book for a small, noisy box for interstellar contact: tables, Sanskrit and a sleeping language model (2026-12-14)
 - [Ada-Algorithms](https://github.com/RobertBoettcherSF/Ada-Algorithms) is the catalog: maintain and verify it
 - Ada/SPARK software, including WebAssembly demos:
   - [ada-ai-amplifier](https://github.com/RobertBoettcherSF/ada-ai-amplifier) ([live](https://robertboettchersf.github.io/ada-ai-amplifier/)) — readable AI building blocks; tensor kernels in SPARK
